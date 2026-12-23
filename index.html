@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,900&family=Cairo:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,900&family=Cairo:wght@400;500;600;700;800&display=swap"></noscript>
-<link rel="stylesheet" href="assets/css/style.css?v=20261223w">
+<link rel="stylesheet" href="assets/css/style.css?v=20261223zz">
 </head>
 <body>
 
@@ -91,7 +91,7 @@
 <!-- hero slider -->
 <section class="kz-hero" id="kzHero" aria-roledescription="carousel" aria-label="أبرز العروض">
   <div class="kz-slides" id="kzSlides">
-    <article class="kz-slide" aria-label="1 من 3">
+    <article class="kz-slide kz-slide--one" aria-label="1 من 3">
       <div class="kz-slide-img">
         <img src="assets/img/hero-1.webp" srcset="assets/img/hero-1-m.webp 820w, assets/img/hero-1.webp 1600w" sizes="100vw" alt="حذاء Air Jordan 1 High باللون الأحمر والأبيض" fetchpriority="high">
         <div class="kz-tag"><b>Air Jordan 1 High</b><span>Gym Red</span><em class="kz-num">6,900 جنيه</em></div>
@@ -100,7 +100,8 @@
         <div class="kz-kicker"><i></i>أسلوبك .. بلا حدود</div>
         <h1 class="kz-h1">أحذية أصلية<br>لعالم أكثر تميزاً</h1>
         <p class="kz-lead">اكتشف أحدث الإصدارات من أشهر العلامات التجارية بجودة أصلية وتصاميم استثنائية.</p>
-        <a href="#best" class="kz-btn">تسوق الآن<svg class="kz-ic"><use href="#i-arrow"/></svg></a>
+        <div class="kz-sz" aria-label="المقاسات المتاحة"><span>40</span><span>41</span><span class="is-on">42</span><span>43</span><span>44</span><span>45</span></div>
+        <a href="#best" class="kz-btn kz-btn-red">تسوق الآن<svg class="kz-ic"><use href="#i-arrow"/></svg></a>
       </div>
     </article>
     <article class="kz-slide kz-slide--dark" aria-label="2 من 3">
@@ -323,8 +324,8 @@
 <a class="kz-wa" href="https://wa.me/201123456789" aria-label="تواصل عبر واتساب"><svg class="kz-ic"><use href="#i-wa"/></svg></a>
 <button class="kz-totop" id="kzTop" aria-label="للأعلى"><svg class="kz-ic"><use href="#i-arrow"/></svg></button>
 
-<script src="assets/js/catalog.js?v=20261223w"></script>
-<script src="assets/js/main.js?v=20261223w"></script>
+<script src="assets/js/catalog.js?v=20261223zz"></script>
+<script src="assets/js/main.js?v=20261223zz"></script>
 <script>document.querySelectorAll('#drawer,#kzCart,#kzMenu').forEach(d=>{const f=()=>{d.inert=d.getAttribute('aria-hidden')==='true'};f();new MutationObserver(f).observe(d,{attributes:true,attributeFilter:['aria-hidden']})});</script>
 </body>
 </html>

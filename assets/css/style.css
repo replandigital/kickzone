@@ -423,3 +423,13 @@ input{font:inherit}
 
 /* phones: bigger shoe, bigger headline */
 @media (max-width:560px){.kz-slide-img{height:min(100vw,500px)}.kz-h1{font-size:clamp(44px,12vw,58px);font-weight:900;line-height:1.08}.kz-btn{height:54px}.kz-lead{margin-bottom:20px}}
+
+/* ---- first slide: oversized lettering and a size row ---- */
+.kz-slide--one{background:#f1f1ef;isolation:isolate}
+.kz-slide--one::after{content:"JORDAN";position:absolute;z-index:-1;left:calc(var(--gut) - 6px);bottom:-.17em;font:900 clamp(120px,17.5vw,250px)/1 "Archivo",sans-serif;letter-spacing:-.055em;color:#e2e2de;direction:ltr;pointer-events:none}
+.kz-slide--one .kz-slide-txt{padding-block:36px 90px}
+.kz-slide--one .kz-h1{font-weight:900;font-size:clamp(38px,4.7vw,66px)}
+.kz-sz{display:flex;gap:8px;margin:0 0 22px;font:700 15px/1 "Archivo",sans-serif}
+.kz-sz span{width:44px;height:44px;display:grid;place-items:center;border-radius:10px;background:#fff;border:1.5px solid #d9d9d5}.kz-sz .is-on{background:var(--ink);border-color:var(--ink);color:#fff}
+@media (max-width:900px){.kz-slide--one::after{bottom:auto;top:min(88vw,440px);font-size:29vw;left:0}.kz-slide--one .kz-slide-txt{padding-block:4px 88px}}
+@media (max-width:560px){.kz-sz{gap:7px}.kz-sz span{flex:1;height:46px;width:auto}.kz-slide--one .kz-lead{margin-bottom:16px}.kz-slide--one .kz-h1{font-size:clamp(42px,11.6vw,56px)}.kz-slide--one .kz-btn{width:100%;justify-content:center}}
