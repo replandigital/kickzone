@@ -433,3 +433,5 @@ input{font:inherit}
 .kz-sz span{width:44px;height:44px;display:grid;place-items:center;border-radius:10px;background:#fff;border:1.5px solid #d9d9d5}.kz-sz .is-on{background:var(--ink);border-color:var(--ink);color:#fff}
 @media (max-width:900px){.kz-slide--one::after{bottom:auto;top:min(88vw,440px);font-size:29vw;left:0}.kz-slide--one .kz-slide-txt{padding-block:4px 88px}}
 @media (max-width:560px){.kz-sz{gap:7px}.kz-sz span{flex:1;height:46px;width:auto}.kz-slide--one .kz-lead{margin-bottom:16px}.kz-slide--one .kz-h1{font-size:clamp(42px,11.6vw,56px)}.kz-slide--one .kz-btn{width:100%;justify-content:center}}
+.kz-wa{right:auto;left:20px}
+@media (max-width:560px){.kz-slide--one .kz-btn{width:calc(100% - 76px)}}
