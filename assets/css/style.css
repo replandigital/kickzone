@@ -417,3 +417,6 @@ input{font:inherit}
 
 .kz-credit{color:var(--ink-3)}
 .kz-credit a{text-decoration:underline}
+
+/* readable text contrast */
+:root{--ink-3:#66686e}
